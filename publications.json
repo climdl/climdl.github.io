@@ -1,8 +1,17 @@
 [
   {
+    "authors": "Puri, C. J. and S. Sandeep",
+    "year": 2027,
+    "title": "Distinct Dynamical Regimes among Synoptic-Scale Vortices: Structure, Heating, and Maintenance",
+    "journal": "Journal of the Atmospheric Sciences",
+    "status": "Under Review",
+    "doi": "",
+    "url": ""
+  },
+  {
     "authors": "Sahu, P. L., S. Sandeep, and H. Kodamana",
     "year": 2026,
-    "title": "Evaluating Machine Learning Weather Prediction Models for Extreme Precipitation Across the Global Tropics",
+    "title": "Evaluating Machine Learning Weather Prediction Models for Extreme Precipitation Across the Global Mid-to-Low Latitudes",
     "journal": "JGR: Machine Learning and Computation",
     "status": "Under Review",
     "doi": "",
@@ -22,9 +31,9 @@
     "year": 2026,
     "title": "Contrasting Effects of Aerosols and Greenhouse Gases on Subseasonal Variability of the Indian Summer Monsoon",
     "journal": "JGR: Atmospheres",
-    "status": "Accepted",
-    "doi": "",
-    "url": ""
+    "status": "Published",
+    "doi": "10.1029/2025JD045845",
+    "url": "http://dx.doi.org/10.1029/2025JD045845"
   },
     {
     "authors": "Manna, G., S. Sandeep, and N. Chen",
