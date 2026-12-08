@@ -338,7 +338,7 @@ function initPublicationsEngine() {
     "Dombo, T. C.",
     "Saran, R.",
     "Anirudh, K. M.",
-    "Puri, C.J.", "Charudatt Puri",
+    "Puri, C. J.", "Charudatt Puri",
     "Singh, R.", "Rahul Singh",
     "Srujan, K. S. S.", "Varunesh Chandra", "Chandra, V."
   ];
